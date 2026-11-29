@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@pixi/particle-emitter": "^5.0.10",
-    "@pixi/sound": "^6.0.2",
+    "@pixi/sound": "^6.0.3",
     "@pixi/tilemap": "^5.0.2",
     "@wasd/shared": "workspace:*",
     "pixi-filters": "^6.1.5",
@@ -26,7 +26,7 @@
     "socket.io-client": "^4.8.4"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.0.2",
     "typescript": "^5.8.0",
