@@ -988,7 +988,7 @@ importers:
         version: 0.301.2(@opentelemetry/api@1.10.0)(supports-color@5.5.0)
       '@posthog/ai':
         specifier: ^7.20.0
-        version: 7.21.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.1)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(posthog-node@5.69.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.3)(zod-to-json-schema@3.25.2(zod@4.6.7))
+        version: 7.21.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.1)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(posthog-node@6.10.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.3)(zod-to-json-schema@3.25.2(zod@4.6.7))
       '@supabase/supabase-js':
         specifier: ^2.119.1
         version: 2.119.1(@opentelemetry/api@1.10.0)
@@ -1047,8 +1047,8 @@ importers:
         specifier: ^8.23.1
         version: 8.23.1
       posthog-node:
-        specifier: ^5.69.0
-        version: 5.69.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+        specifier: ^6.10.1
+        version: 6.10.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       reflect-metadata:
         specifier: ^0.2.2
         version: 0.2.2
@@ -3604,14 +3604,14 @@ packages:
   '@posthog/core@1.30.10':
     resolution: {integrity: sha512-R7Z5jDB3ugwfSujMmRd5osPPR6L6BqfcaSNcYOekzRMZ4Jklq74p05xByP09EnUvKXb5czI+RQVCITTWRWuFXw==}
 
-  '@posthog/core@1.67.1':
-    resolution: {integrity: sha512-Fq8YySx3G2ggxKV/dLf5nfbQocB3/yU6TNSGIyRvVynizrIW8tZfB2HQ/13cY61PoU+cNzvKch+B7Ac+OUkORw==}
+  '@posthog/core@1.73.6':
+    resolution: {integrity: sha512-GFyJdVwoit9nQ++AAejDMfYBn8bBP3ad1rOtsIGZCFwJaAZeJ1ZF19LOALkTd1W9etytlu5UT9NvT/5gvWW9vw==}
 
   '@posthog/types@1.382.0':
     resolution: {integrity: sha512-iK4OcSgvtmS9FZ9EUpvwlRZmHCLXaZ3+6dbRjkE7q9LL0zHLewxJH84H6uGvCw8aGzxs5rIliZqPHgimTcQEaw==}
 
-  '@posthog/types@1.424.0':
-    resolution: {integrity: sha512-58RE0+Lt4vMLYmty2MlyAyfxFJvlM3Fp0tgRT25Klky7FSQvpznX+W9xKyVESB5oIAEJDxfHKX0cwEBHROZKqw==}
+  '@posthog/types@1.430.0':
+    resolution: {integrity: sha512-qnEzeKaUSdwsgobeEjyJM9GAQJfSWodzpA8B4aQj8ND39yoyAS2l2ciSp2GLIecuz4P92OUM+4l8XQQAxglt2g==}
 
   '@preact/signals-core@1.14.5':
     resolution: {integrity: sha512-vcRv7Ityz5JVmeiVqIluLFzT/PDS/AlhHUpw3/aUWqcVUs6bDGIPXE/6RSC4evBNWYvnniozg5Syfj33al3gkg==}
@@ -7291,9 +7291,9 @@ packages:
     resolution: {integrity: sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==}
     engines: {node: '>=12'}
 
-  posthog-node@5.69.0:
-    resolution: {integrity: sha512-sNTR0Ld3WfgXvdOtKw2K6f44MADcDED+35wId+ZJlk3qUt8CoKKBT4uP4jWMPuC9knCc9HWURXexJVY+/gat4g==}
-    engines: {node: ^20.20.0 || >=22.22.0}
+  posthog-node@6.10.1:
+    resolution: {integrity: sha512-DsTwp6jXSglsTGgHRYenTrVR59NsOSuvuaN8pwO9dqHEQCHNDdv0LS8433eVmNK/+D1pg08asFejy3VjKIo4UQ==}
+    engines: {node: '>=22.22.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
       '@react-email/render': ^2.1.0
@@ -11487,7 +11487,7 @@ snapshots:
       - react
       - react-native
 
-  '@posthog/ai@7.21.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.1)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(posthog-node@5.69.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.3)(zod-to-json-schema@3.25.2(zod@4.6.7))':
+  '@posthog/ai@7.21.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.1)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-http@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(posthog-node@6.10.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.3)(zod-to-json-schema@3.25.2(zod@4.6.7))':
     dependencies:
       '@anthropic-ai/sdk': 0.78.0(zod@4.6.7)
       '@google/genai': 1.52.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.1)(zod@4.6.7))
@@ -11495,7 +11495,7 @@ snapshots:
       '@posthog/core': 1.30.10
       langchain: 1.4.4(@langchain/core@1.1.48(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(openai@6.49.0(ws@8.23.3)(zod@4.6.7))(ws@8.23.3))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@1.25.1(@opentelemetry/api@1.10.0))(openai@6.49.0(ws@8.23.3)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.3)(zod-to-json-schema@3.25.2(zod@4.6.7))
       openai: 6.49.0(ws@8.23.3)(zod@4.6.7)
-      posthog-node: 5.69.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
+      posthog-node: 6.10.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2)
       uuid: 11.1.1
       zod: 4.6.7
     optionalDependencies:
@@ -11522,13 +11522,13 @@ snapshots:
     dependencies:
       '@posthog/types': 1.382.0
 
-  '@posthog/core@1.67.1':
+  '@posthog/core@1.73.6':
     dependencies:
-      '@posthog/types': 1.424.0
+      '@posthog/types': 1.430.0
 
   '@posthog/types@1.382.0': {}
 
-  '@posthog/types@1.424.0': {}
+  '@posthog/types@1.430.0': {}
 
   '@preact/signals-core@1.14.5': {}
 
@@ -15677,9 +15677,9 @@ snapshots:
 
   postgres@3.4.7: {}
 
-  posthog-node@5.69.0(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
+  posthog-node@6.10.1(@opentelemetry/api@1.10.0)(rxjs@7.8.2):
     dependencies:
-      '@posthog/core': 1.67.1
+      '@posthog/core': 1.73.6
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       rxjs: 7.8.2
