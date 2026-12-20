@@ -35,7 +35,7 @@
   "dependencies": {
     "cannon-es": "^0.20.0",
     "eventemitter3": "^5.0.4",
-    "ioredis": "^5.11.0",
+    "ioredis": "^6.2.0",
     "nanoid": "^5.1.16",
     "zod": "^4.6.7"
   },
