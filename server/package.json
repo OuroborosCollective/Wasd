@@ -25,7 +25,7 @@
     "@traceloop/instrumentation-google-generativeai": "^0.27.0",
     "@wasd/core-logic": "workspace:*",
     "@wasd/shared": "workspace:*",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "commander": "^15.1.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
